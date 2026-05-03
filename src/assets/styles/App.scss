@@ -1,0 +1,93 @@
+$btn-border-radius: 0rem;
+$btn-border-radius-sm: 0rem;
+$btn-border-radius-lg: 0rem;
+
+$dark:  black;
+$primary: grey;
+
+@import '../../../node_modules/bootstrap/scss/_functions.scss';
+@import '../../../node_modules/bootstrap/scss/_variables.scss';
+
+$form-select-bg:                   $dark;
+$form-select-border-width:          1px;
+$form-select-border-radius:         0rem;
+$form-select-border-color:          $white;
+$form-select-focus-border-color:    $white;
+
+$form-check-input-width:                  1.6em;
+$form-check-input-bg:                     $dark;
+$form-check-input-border:                 var(--#{$prefix}border-width) solid $secondary;
+$form-check-input-border-radius:          0em;
+$form-check-input-focus-border:           none;
+$form-check-input-focus-box-shadow:       none;
+$form-check-input-checked-bg-color:       $dark;
+$form-check-input-checked-border-color:   $secondary;
+
+@import '../../../node_modules/bootstrap/scss/bootstrap.scss';
+
+.snap-stop{
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    div{
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+    }
+  
+}
+
+.bg-transparent-gradient{
+    background: #000000;
+background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.75) 100%);
+}
+
+  .btn-scroll:active {
+    transform: scale(0.7);
+  }  
+  .poster-container{
+    z-index: 0;
+  }
+  .poster{
+    height: 300px;
+  } 
+  @media screen and (max-width: 768px) {
+  .poster {
+    height: 140px; 
+  }}
+  
+
+   .btn-play{ 
+      font-size: 2em;
+      display: none;
+  }
+
+  .poster-container:hover{
+    z-index: 1;
+     .poster{
+      transform: scale(1.1);
+      box-shadow: 0px 0px 22px 5px rgba(0, 0, 0, 1);
+      border-radius: 6px;
+    }
+    
+    .btn-play{
+      display: flex;
+      font-size: 3em;
+    }
+  }
+   
+@for $ls-value from 1 through 10 {
+  .ls-#{$ls-value} {
+    letter-spacing: ($ls-value / 10) + rem;
+  }
+}
+
+.lh-none {
+  line-height: 0%;
+}
+
+.no-arrow .dropdown-toggle::after {
+    display: none;
+}
+
+.dropdown-menu {
+    position: absolute !important;
+}
